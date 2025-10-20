@@ -1,0 +1,74 @@
+[
+  {
+    "model": "gym.powercategory",
+    "pk": 1,
+    "fields": {
+      "title": "Легка вага"
+    }
+  },
+  {
+    "model": "gym.powercategory",
+    "pk": 2,
+    "fields": {
+      "title": "Тяжка вага"
+    }
+  },
+  {
+    "model": "gym.weightcategory",
+    "pk": 1,
+    "fields": {
+      "title": "До 75 кг"
+    }
+  },
+  {
+    "model": "gym.weightcategory",
+    "pk": 2,
+    "fields": {
+      "title": "Понад 75 кг"
+    }
+  },
+  {
+    "model": "gym.coach",
+    "pk": 1,
+    "fields": {
+      "first_name": "Олександр",
+      "last_name": "Іванов",
+      "salary": "35000.00",
+      "power_category": 1,
+      "weight_category": 1
+    }
+  },
+  {
+    "model": "gym.coach",
+    "pk": 2,
+    "fields": {
+      "first_name": "Марія",
+      "last_name": "Петрова",
+      "salary": "42000.00",
+      "power_category": 2,
+      "weight_category": 2
+    }
+  },
+  {
+    "model": "gym.visitor",
+    "pk": 1,
+    "fields": {
+      "first_name": "Віталій",
+      "last_name": "Ковальчук",
+      "iphone_number": "380501234567",
+      "date_birth": "1995-10-20",
+      "coach": 1
+    }
+  },
+  {
+    "model": "gym.visitor",
+    "pk": 2,
+    "fields": {
+      "first_name": "Анна",
+      "last_name": "Мельник",
+      "iphone_number": "380967654321",
+      "date_birth": "2000-05-15",
+      "coach": 2
+    }
+  }
+]
